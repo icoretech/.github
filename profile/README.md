@@ -33,7 +33,7 @@
 
 | Project | What it is | Stars | Latest |
 | :--- | :--- | ---: | :--- |
-| [codex-pooler](https://github.com/icoretech/codex-pooler) | The self-hosted Codex gateway for teams, agents and you. | 247 | v0.17.2 |
+| [codex-pooler](https://github.com/icoretech/codex-pooler) | The self-hosted Codex gateway for teams, agents and you. | 247 | v0.17.3 |
 | [airbroke](https://github.com/icoretech/airbroke) | Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. | 221 | v1.4.13 |
 | [nod](https://github.com/icoretech/nod) | A browser extension for X: see who follows you, right beside each post. | 0 | v0.2.0 |
 | [helm](https://github.com/icoretech/helm) | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 18 | — |
@@ -43,4 +43,4 @@
 | [mattermost-timeline](https://github.com/icoretech/mattermost-timeline) | Webhook-powered event timeline for Mattermost: deploys, alerts, incidents. | 11 | v2.2.3 |
 | [mattermost-voice-messages](https://github.com/icoretech/mattermost-voice-messages) | WhatsApp-style voice messages for Mattermost channels and threads. | 10 | v0.3.9 |
 
-<sub>Stars and releases are refreshed daily from public GitHub data · Updated 2026-12-02</sub>
+<sub>Stars and releases are refreshed daily from public GitHub data · Updated 2026-12-03</sub>

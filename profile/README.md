@@ -43,4 +43,4 @@
 | [mattermost-timeline](https://github.com/icoretech/mattermost-timeline) | Webhook-powered event timeline for Mattermost: deploys, alerts, incidents. | 11 | v3.1.0 |
 | [mattermost-voice-messages](https://github.com/icoretech/mattermost-voice-messages) | WhatsApp-style voice messages for Mattermost channels and threads. | 11 | v0.4.0 |
 
-<sub>Stars and releases are refreshed daily from public GitHub data · Updated 2026-12-13</sub>
+<sub>Stars and releases are refreshed daily from public GitHub data · Updated 2026-12-14</sub>

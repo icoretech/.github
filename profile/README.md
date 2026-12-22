@@ -38,9 +38,9 @@
 | [nod](https://github.com/icoretech/nod) | A browser extension for X: see who follows you, right beside each post. | 0 | v0.3.1 |
 | [helm](https://github.com/icoretech/helm) | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 18 | — |
 | [wootty](https://github.com/icoretech/wootty) | A browser terminal for shells, coding agents and long-running work. | 32 | v0.3.5 |
-| [warden-mcp](https://github.com/icoretech/warden-mcp) | Vaultwarden / Bitwarden MCP server for credential-aware AI agents. | 39 | v0.2.93 |
+| [warden-mcp](https://github.com/icoretech/warden-mcp) | Vaultwarden / Bitwarden MCP server for credential-aware AI agents. | 39 | — |
 | [spotify-client](https://github.com/icoretech/spotify-client) | A Ruby client for the Spotify Web API. Small, complete, tested. | 79 | v2.0.0 |
 | [mattermost-timeline](https://github.com/icoretech/mattermost-timeline) | Webhook-powered event timeline for Mattermost: deploys, alerts, incidents. | 11 | v3.1.0 |
 | [mattermost-voice-messages](https://github.com/icoretech/mattermost-voice-messages) | WhatsApp-style voice messages for Mattermost channels and threads. | 12 | v0.4.0 |
 
-<sub>Stars and releases are refreshed daily from public GitHub data · Updated 2026-12-21</sub>
+<sub>Stars and releases are refreshed daily from public GitHub data · Updated 2026-12-22</sub>

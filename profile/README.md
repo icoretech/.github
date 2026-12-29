@@ -15,6 +15,8 @@
 <p align="center">
   <a href="https://icorete.ch"><b>icorete.ch</b></a> &nbsp;·&nbsp;
   <a href="https://audiobox.fm"><b>AudioBox</b></a> &nbsp;·&nbsp;
+  <a href="https://motion.glass"><b>Motion Glass</b></a> &nbsp;·&nbsp;
+  <a href="https://gaugefall.com"><b>Gaugefall</b></a> &nbsp;·&nbsp;
   <a href="https://airbroke.icorete.ch"><b>Airbroke</b></a> &nbsp;·&nbsp;
   <a href="https://codex-pooler.com"><b>Codex Pooler</b></a> &nbsp;·&nbsp;
   <a href="https://x.com/icoretech_inc"><b>X</b></a> &nbsp;·&nbsp;
@@ -26,6 +28,8 @@
 ### What we make
 
 - **[AudioBox](https://audiobox.fm)** — The definitive home for your media library, in the cloud.
+- **[Motion Glass](https://motion.glass)** — Two Mac apps for your songs.
+- **[Gaugefall](https://gaugefall.com)** — A one-on-one card duel, on Roblox from January 7, 2027.
 - **[Airbroke](https://airbroke.icorete.ch)** — Self-hosted, Sentry-compatible error catcher.
 - **[Codex Pooler](https://codex-pooler.com)** — The self-hosted Codex gateway for teams and agents.
 

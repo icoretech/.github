@@ -38,9 +38,9 @@
 | Project | What it is | Stars | Latest |
 | :--- | :--- | ---: | :--- |
 | [codex-pooler](https://github.com/icoretech/codex-pooler) | The self-hosted Codex gateway for teams, agents and you. | 251 | v0.18.7 |
-| [airbroke](https://github.com/icoretech/airbroke) | Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. | 220 | v1.5.0 |
-| [nod](https://github.com/icoretech/nod) | A browser extension for X: see who follows you, right beside each post. | 0 | v0.3.1 |
-| [helm](https://github.com/icoretech/helm) | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 18 | — |
+| [airbroke](https://github.com/icoretech/airbroke) | Open-source, Sentry-compatible error catcher. Self-hosted, Postgres-backed. | 221 | v1.5.0 |
+| [nod](https://github.com/icoretech/nod) | A browser extension for X: see who follows you, right beside each post. | 1 | v0.3.1 |
+| [helm](https://github.com/icoretech/helm) | The iCoreTech Helm charts: opinionated Kubernetes deployments. | 19 | — |
 | [wootty](https://github.com/icoretech/wootty) | A browser terminal for shells, coding agents and long-running work. | 32 | v0.3.5 |
 | [warden-mcp](https://github.com/icoretech/warden-mcp) | Vaultwarden / Bitwarden MCP server for credential-aware AI agents. | 41 | v0.2.101 |
 | [spotify-client](https://github.com/icoretech/spotify-client) | A Ruby client for the Spotify Web API. Small, complete, tested. | 79 | v2.0.0 |
